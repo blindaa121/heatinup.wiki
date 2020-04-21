@@ -20,7 +20,7 @@
 | style           | string       | not null, indexed, unique |
 | description     | text         | not null, indexed, unique |
 | size            | integer      | not null                  |
-| price           | integer      | not null,                 |
+| price           | integer      | not null                  |
 | created_at      | datetime     | not null                  |
 | updated_at      | datetime     | not null                  |
 
