@@ -1,4 +1,4 @@
-###  ```Users```
+###  ```users```
 
 | Column          | Data Type    | Details                   |
 | --------------- |:------------:| -------------------------:|
@@ -12,15 +12,22 @@
  
 
 
-###  ```Products```
+###  ```sneakers```
 | Column          | Data Type    | Details                   |
 | --------------- |:------------:| -------------------------:|
-| id              | integer      | not null, primary key     |
+| `id`             | integer      | not null, primary key     |
+| name            | string       | not null, indexed, unique |
+| description     | text         | not null                  |
+| release date    | date         | not null, indexed         |
+| sku             | string       | not null, indexed, unique |
 | brand           | string       | not null, indexed, unique |
-| style           | string       | not null, indexed, unique |
-| description     | text         | not null, indexed, unique |
-| size            | integer      | not null                  |
-| price           | integer      | not null                  |
+| upper material  | string       | not null, indexed         |
+| main color      | string       | not null, indexed         |
+| colorway        | string       | not null, indexed, unique |
+| designer        | string       | not null, indexed         |
+| silhouette      | string       | not null, indexed         |
+| technology      | string       | not null, indexed         |
+| category        | string       | not null, indexed         |
 | created_at      | datetime     | not null                  |
 | updated_at      | datetime     | not null                  |
-
+* index on 
