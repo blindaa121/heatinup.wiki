@@ -43,13 +43,20 @@
         price: 350,
         condition: "New"     
       },
-    listings: {
       45: {
         id: 45,
         sneaker_id: 2,
         size: 9.0,
         price: 250,
         condition: "New"     
+      },
+      55: {
+        id: 55,
+        sneaker_id: 2,
+        size: 8.5,
+        price: 280,
+        condition: "New"
+        }     
       },
     users: {
       12: {
@@ -58,7 +65,7 @@
       },
       21: {
         id: 21,
-        email: "mjthegoat@goat.com"
+        email: "mjthegoat@realones.net"
       },
       36: {
         id: 36,
