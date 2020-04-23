@@ -60,5 +60,5 @@
 | `updated_at`      | datetime     | not null                  |
 * `user_id` references users
 * `sneaker_id` references sneakers
-* index on [:user_id, :listing_id], unique: true
+* index on `[:user_id, :listing_id], unique: true`
 
