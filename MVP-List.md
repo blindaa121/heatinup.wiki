@@ -12,10 +12,10 @@ Inspired by GOAT, HEAT is a one-stop shop for all of your sneaker related needs.
 * Users can browse the Collection index, which will showcase shoes by category (Top 20, Air Jordan 1, Checks over Stripes, etc)
 * Users can browse through a Show All Sneakers page
 * CRUD cycle (listings)
-  * CREATE - Logged in users can post a listing via the sneaker's listing page (input: price, size, and condition)
-  * READ - Newly created listings can be viewed in sneaker's listing page
-  * UPDATE - Logged in users can make changes to their listing (ie. change price, size, etc.)
-  * DESTROY - Logged in users can remove their posted listings
+  * Create - Logged in users can post a listing via the sneaker's listing page (input: price, size, and condition)
+  * Read - Newly created listings can be viewed in sneaker's listing page
+  * Update - Logged in users can make changes to their listing (ie. change price, size, etc.)
+  * Delete - Logged in users can remove their posted listings
 ### 4. Shopping Cart (2 days)
 * Logged in users will be able to add or remove items from their shopping cart
 * Allow users to have the option to continue shopping
