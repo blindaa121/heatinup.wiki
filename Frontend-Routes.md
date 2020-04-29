@@ -24,7 +24,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/collections`
     * `CollectionsComponent` 
 * `/cart`
-    * `CartComponent`
     * `CartIndexComponent`
          * `CartItemsComponent` 
 * `/styles`
